@@ -1,3 +1,11 @@
 pytest>=8.0
+uvicorn
+fastapi
 pandas
 pynput>=1.7.7
+numpy
+scikit-learn>=1.9.1
+streamlit>=1.40
+httpx
+pydantic
+plotly>=5.24
