@@ -1,9 +1,15 @@
 # Détection comportementale des bots web par IA
 
+![AI-Based Behavioral Bot Detection academic cover](docs/assets/behavioral-bot-detection-cover.png)
+
 > **Nom du projet :** AI-Based Behavioral Bot Detection  
 > **Équipe :** Imrane, Hiba, Saad, Chahd et Yahya  
 > **Contexte :** projet universitaire d'intelligence artificielle  
 > **Statut :** recherche, spécification et préparation du MVP
+
+**Current MVP study:** [Scientific protocol for behavioral bot detection (English)](docs/SCIENTIFIC_PROTOCOL.md). The project overview below records the broader research roadmap.
+
+[Code component guide (English)](docs/CODE_GUIDE.md) explains the modules, highlighted code examples, and their role in the experiment.
 
 ## 1. Présentation
 
